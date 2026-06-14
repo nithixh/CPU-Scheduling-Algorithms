@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SJF</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h1>SJF Scheduling</h1>
+
+<div class="card">
+    <p>Shortest job executes first. Non-preemptive.</p>
+</div>
+
+<div class="card">
+    Arrival: <input id="arrival">
+    Burst: <input id="burst">
+    <button onclick="addProcess()">Add</button>
+
+    <table id="table" border="1">
+        <tr><th>PID</th><th>AT</th><th>BT</th></tr>
+    </table>
+
+    <button onclick="sjf()">Run</button>
+</div>
+
+<div class="card" id="output"></div>
+
+</body>
+</html>

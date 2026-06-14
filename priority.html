@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Priority</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h1>Priority Scheduling</h1>
+
+<div class="card">
+    <p>Process with highest priority (lowest value) runs first.</p>
+</div>
+
+<div class="card">
+    Arrival: <input id="arrival">
+    Burst: <input id="burst">
+    Priority: <input id="priority">
+    <button onclick="addProcess()">Add</button>
+
+    <table id="table" border="1">
+        <tr><th>PID</th><th>AT</th><th>BT</th><th>Priority</th></tr>
+    </table>
+
+    <button onclick="priorityScheduling()">Run</button>
+</div>
+
+<div class="card" id="output"></div>
+
+</body>
+</html>

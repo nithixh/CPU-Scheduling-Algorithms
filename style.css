@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 50px;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+a {
+    display: block;
+    width: 200px;
+    margin: 15px auto;
+    padding: 15px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #ffd369;
+    transform: scale(1.05);
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 20px auto;
+}
+
+input {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    background: white;
+    color: black;
+    margin-top: 10px;
+}
